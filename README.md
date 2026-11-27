@@ -298,24 +298,6 @@ enforce authorization checks for every document, protect password
 material, apply least-privilege database access, and secure backups.
 
 
-10. Author Notes -- Complete Before Publishing
-
-Fill in these details from your actual lab evidence:
-
-
-
-Assessment date: [27-Nov-2026]
-
-Lab / target URL: [medirozahospital.com]
-
-SQL injection test location: [milestone1_initial-access/patient-portal-bypass]
-
-Number of PDF report :[3]
-
-Screenshots: [Milestone2_data-extraction]
-
-
-
 Disclaimer: This README is a project summary based on the activities
 described by the project author. It is not an independent validation of
 the target or its vulnerabilities. All testing must be authorized and
